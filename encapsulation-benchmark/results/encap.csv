@@ -1,0 +1,6 @@
+"Benchmark","Mode","Threads","Samples","Score","Score Error (99.9%)","Unit"
+"org.benchmark.EncapsulationTime.mlkem1024","avgt",1,30,84.569166,0.462613,"us/op"
+"org.benchmark.EncapsulationTime.mlkem768","avgt",1,30,56.793084,1.018571,"us/op"
+"org.benchmark.EncapsulationTime.sntrup761","avgt",1,30,6658.018305,2.483594,"us/op"
+"org.benchmark.EncapsulationTime.sntrup857","avgt",1,30,8418.072618,2.633467,"us/op"
+"org.benchmark.EncapsulationTime.x25519agreement","avgt",1,30,82.169272,0.689115,"us/op"

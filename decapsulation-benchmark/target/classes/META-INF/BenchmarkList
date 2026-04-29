@@ -1,0 +1,4 @@
+JMH S 31 org.benchmark.DecapsulationTime S 63 org.benchmark.jmh_generated.DecapsulationTime_mlkem1024_jmhTest S 9 mlkem1024 S 11 AverageTime E A 1 1 1 E E E E E E E I 1 6 E E E E E E U 12 MICROSECONDS E E 
+JMH S 31 org.benchmark.DecapsulationTime S 62 org.benchmark.jmh_generated.DecapsulationTime_mlkem768_jmhTest S 8 mlkem768 S 11 AverageTime E A 1 1 1 E E E E E E E I 1 6 E E E E E E U 12 MICROSECONDS E E 
+JMH S 31 org.benchmark.DecapsulationTime S 63 org.benchmark.jmh_generated.DecapsulationTime_sntrup761_jmhTest S 9 sntrup761 S 11 AverageTime E A 1 1 1 E E E E E E E I 1 6 E E E E E E U 12 MICROSECONDS E E 
+JMH S 31 org.benchmark.DecapsulationTime S 63 org.benchmark.jmh_generated.DecapsulationTime_sntrup857_jmhTest S 9 sntrup857 S 11 AverageTime E A 1 1 1 E E E E E E E I 1 6 E E E E E E U 12 MICROSECONDS E E 

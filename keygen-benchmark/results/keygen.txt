@@ -1,0 +1,506 @@
+# JMH version: 1.37
+# VM version: JDK 17.0.17, OpenJDK 64-Bit Server VM, 17.0.17+10-Debian-1deb12u1
+# VM invoker: /usr/lib/jvm/java-17-openjdk-amd64/bin/java
+# VM options: <none>
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: org.benchmark.KeyGenerationTime.mlkem1024
+
+# Run progress: 0.00% complete, ETA 00:50:00
+# Fork: 1 of 6
+# Warmup Iteration   1: 86.988 us/op
+# Warmup Iteration   2: 85.364 us/op
+# Warmup Iteration   3: 85.414 us/op
+# Warmup Iteration   4: 85.372 us/op
+# Warmup Iteration   5: 85.460 us/op
+Iteration   1: 85.321 us/op
+Iteration   2: 85.268 us/op
+Iteration   3: 85.275 us/op
+Iteration   4: 85.272 us/op
+Iteration   5: 85.281 us/op
+
+# Run progress: 3.33% complete, ETA 00:48:26
+# Fork: 2 of 6
+# Warmup Iteration   1: 96.397 us/op
+# Warmup Iteration   2: 95.590 us/op
+# Warmup Iteration   3: 95.574 us/op
+# Warmup Iteration   4: 95.540 us/op
+# Warmup Iteration   5: 95.561 us/op
+Iteration   1: 95.530 us/op
+Iteration   2: 95.532 us/op
+Iteration   3: 95.508 us/op
+Iteration   4: 95.526 us/op
+Iteration   5: 95.516 us/op
+
+# Run progress: 6.67% complete, ETA 00:46:45
+# Fork: 3 of 6
+# Warmup Iteration   1: 86.817 us/op
+# Warmup Iteration   2: 85.653 us/op
+# Warmup Iteration   3: 85.643 us/op
+# Warmup Iteration   4: 85.588 us/op
+# Warmup Iteration   5: 85.598 us/op
+Iteration   1: 85.566 us/op
+Iteration   2: 85.607 us/op
+Iteration   3: 85.606 us/op
+Iteration   4: 85.577 us/op
+Iteration   5: 85.569 us/op
+
+# Run progress: 10.00% complete, ETA 00:45:05
+# Fork: 4 of 6
+# Warmup Iteration   1: 86.705 us/op
+# Warmup Iteration   2: 85.613 us/op
+# Warmup Iteration   3: 85.644 us/op
+# Warmup Iteration   4: 85.624 us/op
+# Warmup Iteration   5: 85.637 us/op
+Iteration   1: 85.617 us/op
+Iteration   2: 85.628 us/op
+Iteration   3: 85.664 us/op
+Iteration   4: 85.611 us/op
+Iteration   5: 85.618 us/op
+
+# Run progress: 13.33% complete, ETA 00:43:25
+# Fork: 5 of 6
+# Warmup Iteration   1: 86.736 us/op
+# Warmup Iteration   2: 85.718 us/op
+# Warmup Iteration   3: 85.662 us/op
+# Warmup Iteration   4: 85.782 us/op
+# Warmup Iteration   5: 85.823 us/op
+Iteration   1: 85.730 us/op
+Iteration   2: 85.774 us/op
+Iteration   3: 85.637 us/op
+Iteration   4: 85.679 us/op
+Iteration   5: 85.695 us/op
+
+# Run progress: 16.67% complete, ETA 00:41:44
+# Fork: 6 of 6
+# Warmup Iteration   1: 86.830 us/op
+# Warmup Iteration   2: 85.753 us/op
+# Warmup Iteration   3: 85.799 us/op
+# Warmup Iteration   4: 85.784 us/op
+# Warmup Iteration   5: 85.783 us/op
+Iteration   1: 85.752 us/op
+Iteration   2: 85.761 us/op
+Iteration   3: 85.740 us/op
+Iteration   4: 85.784 us/op
+Iteration   5: 85.823 us/op
+
+
+Result "org.benchmark.KeyGenerationTime.mlkem1024":
+  87.249 ±(99.9%) 2.517 us/op [Average]
+  (min, avg, max) = (85.268, 87.249, 95.532), stdev = 3.767
+  CI (99.9%): [84.732, 89.766] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 17.0.17, OpenJDK 64-Bit Server VM, 17.0.17+10-Debian-1deb12u1
+# VM invoker: /usr/lib/jvm/java-17-openjdk-amd64/bin/java
+# VM options: <none>
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: org.benchmark.KeyGenerationTime.mlkem768
+
+# Run progress: 20.00% complete, ETA 00:40:04
+# Fork: 1 of 6
+# Warmup Iteration   1: 60.793 us/op
+# Warmup Iteration   2: 62.374 us/op
+# Warmup Iteration   3: 62.465 us/op
+# Warmup Iteration   4: 62.391 us/op
+# Warmup Iteration   5: 62.456 us/op
+Iteration   1: 62.468 us/op
+Iteration   2: 62.455 us/op
+Iteration   3: 62.452 us/op
+Iteration   4: 62.454 us/op
+Iteration   5: 62.426 us/op
+
+# Run progress: 23.33% complete, ETA 00:38:24
+# Fork: 2 of 6
+# Warmup Iteration   1: 60.436 us/op
+# Warmup Iteration   2: 62.255 us/op
+# Warmup Iteration   3: 62.208 us/op
+# Warmup Iteration   4: 62.246 us/op
+# Warmup Iteration   5: 62.227 us/op
+Iteration   1: 62.201 us/op
+Iteration   2: 62.211 us/op
+Iteration   3: 62.283 us/op
+Iteration   4: 62.226 us/op
+Iteration   5: 62.165 us/op
+
+# Run progress: 26.67% complete, ETA 00:36:44
+# Fork: 3 of 6
+# Warmup Iteration   1: 56.094 us/op
+# Warmup Iteration   2: 55.118 us/op
+# Warmup Iteration   3: 55.045 us/op
+# Warmup Iteration   4: 55.067 us/op
+# Warmup Iteration   5: 55.059 us/op
+Iteration   1: 55.046 us/op
+Iteration   2: 55.063 us/op
+Iteration   3: 55.049 us/op
+Iteration   4: 55.075 us/op
+Iteration   5: 55.085 us/op
+
+# Run progress: 30.00% complete, ETA 00:35:04
+# Fork: 4 of 6
+# Warmup Iteration   1: 56.133 us/op
+# Warmup Iteration   2: 55.479 us/op
+# Warmup Iteration   3: 55.451 us/op
+# Warmup Iteration   4: 55.452 us/op
+# Warmup Iteration   5: 55.439 us/op
+Iteration   1: 55.445 us/op
+Iteration   2: 55.453 us/op
+Iteration   3: 55.443 us/op
+Iteration   4: 55.426 us/op
+Iteration   5: 55.426 us/op
+
+# Run progress: 33.33% complete, ETA 00:33:24
+# Fork: 5 of 6
+# Warmup Iteration   1: 55.911 us/op
+# Warmup Iteration   2: 55.022 us/op
+# Warmup Iteration   3: 55.002 us/op
+# Warmup Iteration   4: 54.996 us/op
+# Warmup Iteration   5: 54.998 us/op
+Iteration   1: 54.999 us/op
+Iteration   2: 55.004 us/op
+Iteration   3: 55.009 us/op
+Iteration   4: 55.014 us/op
+Iteration   5: 55.029 us/op
+
+# Run progress: 36.67% complete, ETA 00:31:43
+# Fork: 6 of 6
+# Warmup Iteration   1: 55.012 us/op
+# Warmup Iteration   2: 54.147 us/op
+# Warmup Iteration   3: 54.090 us/op
+# Warmup Iteration   4: 54.094 us/op
+# Warmup Iteration   5: 54.102 us/op
+Iteration   1: 54.115 us/op
+Iteration   2: 54.113 us/op
+Iteration   3: 54.109 us/op
+Iteration   4: 54.125 us/op
+Iteration   5: 54.111 us/op
+
+
+Result "org.benchmark.KeyGenerationTime.mlkem768":
+  57.383 ±(99.9%) 2.395 us/op [Average]
+  (min, avg, max) = (54.109, 57.383, 62.468), stdev = 3.584
+  CI (99.9%): [54.988, 59.777] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 17.0.17, OpenJDK 64-Bit Server VM, 17.0.17+10-Debian-1deb12u1
+# VM invoker: /usr/lib/jvm/java-17-openjdk-amd64/bin/java
+# VM options: <none>
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: org.benchmark.KeyGenerationTime.sntrup761
+
+# Run progress: 40.00% complete, ETA 00:30:03
+# Fork: 1 of 6
+# Warmup Iteration   1: 47128.266 us/op
+# Warmup Iteration   2: 46357.722 us/op
+# Warmup Iteration   3: 46350.039 us/op
+# Warmup Iteration   4: 46335.230 us/op
+# Warmup Iteration   5: 46329.946 us/op
+Iteration   1: 46321.669 us/op
+Iteration   2: 46343.610 us/op
+Iteration   3: 46336.004 us/op
+Iteration   4: 46331.127 us/op
+Iteration   5: 46332.888 us/op
+
+# Run progress: 43.33% complete, ETA 00:28:23
+# Fork: 2 of 6
+# Warmup Iteration   1: 47226.076 us/op
+# Warmup Iteration   2: 46367.462 us/op
+# Warmup Iteration   3: 46352.415 us/op
+# Warmup Iteration   4: 46351.104 us/op
+# Warmup Iteration   5: 46326.290 us/op
+Iteration   1: 46336.271 us/op
+Iteration   2: 46375.205 us/op
+Iteration   3: 46329.765 us/op
+Iteration   4: 46336.894 us/op
+Iteration   5: 46335.266 us/op
+
+# Run progress: 46.67% complete, ETA 00:26:43
+# Fork: 3 of 6
+# Warmup Iteration   1: 47178.051 us/op
+# Warmup Iteration   2: 46359.438 us/op
+# Warmup Iteration   3: 46352.125 us/op
+# Warmup Iteration   4: 46345.075 us/op
+# Warmup Iteration   5: 46347.135 us/op
+Iteration   1: 46342.516 us/op
+Iteration   2: 46362.224 us/op
+Iteration   3: 46355.987 us/op
+Iteration   4: 46359.766 us/op
+Iteration   5: 46346.539 us/op
+
+# Run progress: 50.00% complete, ETA 00:25:03
+# Fork: 4 of 6
+# Warmup Iteration   1: 47046.104 us/op
+# Warmup Iteration   2: 46349.318 us/op
+# Warmup Iteration   3: 46378.563 us/op
+# Warmup Iteration   4: 46326.220 us/op
+# Warmup Iteration   5: 46322.059 us/op
+Iteration   1: 46323.626 us/op
+Iteration   2: 46328.559 us/op
+Iteration   3: 46321.680 us/op
+Iteration   4: 46332.257 us/op
+Iteration   5: 46311.360 us/op
+
+# Run progress: 53.33% complete, ETA 00:23:23
+# Fork: 5 of 6
+# Warmup Iteration   1: 47227.253 us/op
+# Warmup Iteration   2: 46371.486 us/op
+# Warmup Iteration   3: 46364.159 us/op
+# Warmup Iteration   4: 46360.143 us/op
+# Warmup Iteration   5: 46363.473 us/op
+Iteration   1: 46362.745 us/op
+Iteration   2: 46391.537 us/op
+Iteration   3: 46351.745 us/op
+Iteration   4: 46364.006 us/op
+Iteration   5: 46347.316 us/op
+
+# Run progress: 56.67% complete, ETA 00:21:43
+# Fork: 6 of 6
+# Warmup Iteration   1: 47171.621 us/op
+# Warmup Iteration   2: 46357.217 us/op
+# Warmup Iteration   3: 46361.871 us/op
+# Warmup Iteration   4: 46355.519 us/op
+# Warmup Iteration   5: 46360.004 us/op
+Iteration   1: 46362.991 us/op
+Iteration   2: 46360.363 us/op
+Iteration   3: 46343.405 us/op
+Iteration   4: 46330.617 us/op
+Iteration   5: 46327.300 us/op
+
+
+Result "org.benchmark.KeyGenerationTime.sntrup761":
+  46343.508 ±(99.9%) 12.070 us/op [Average]
+  (min, avg, max) = (46311.360, 46343.508, 46391.537), stdev = 18.066
+  CI (99.9%): [46331.438, 46355.578] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 17.0.17, OpenJDK 64-Bit Server VM, 17.0.17+10-Debian-1deb12u1
+# VM invoker: /usr/lib/jvm/java-17-openjdk-amd64/bin/java
+# VM options: <none>
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: org.benchmark.KeyGenerationTime.sntrup857
+
+# Run progress: 60.00% complete, ETA 00:20:02
+# Fork: 1 of 6
+# Warmup Iteration   1: 60381.847 us/op
+# Warmup Iteration   2: 58685.411 us/op
+# Warmup Iteration   3: 58702.924 us/op
+# Warmup Iteration   4: 58673.618 us/op
+# Warmup Iteration   5: 58698.881 us/op
+Iteration   1: 58683.661 us/op
+Iteration   2: 58693.333 us/op
+Iteration   3: 58697.317 us/op
+Iteration   4: 58698.926 us/op
+Iteration   5: 58730.027 us/op
+
+# Run progress: 63.33% complete, ETA 00:18:22
+# Fork: 2 of 6
+# Warmup Iteration   1: 59924.045 us/op
+# Warmup Iteration   2: 58689.142 us/op
+# Warmup Iteration   3: 58701.048 us/op
+# Warmup Iteration   4: 58687.783 us/op
+# Warmup Iteration   5: 58689.995 us/op
+Iteration   1: 58685.142 us/op
+Iteration   2: 58699.508 us/op
+Iteration   3: 58701.096 us/op
+Iteration   4: 58690.774 us/op
+Iteration   5: 58724.872 us/op
+
+# Run progress: 66.67% complete, ETA 00:16:42
+# Fork: 3 of 6
+# Warmup Iteration   1: 59860.057 us/op
+# Warmup Iteration   2: 58678.611 us/op
+# Warmup Iteration   3: 58691.034 us/op
+# Warmup Iteration   4: 58717.539 us/op
+# Warmup Iteration   5: 58687.503 us/op
+Iteration   1: 58696.646 us/op
+Iteration   2: 58683.450 us/op
+Iteration   3: 58690.671 us/op
+Iteration   4: 58675.000 us/op
+Iteration   5: 58684.128 us/op
+
+# Run progress: 70.00% complete, ETA 00:15:02
+# Fork: 4 of 6
+# Warmup Iteration   1: 59627.796 us/op
+# Warmup Iteration   2: 58718.859 us/op
+# Warmup Iteration   3: 58680.401 us/op
+# Warmup Iteration   4: 58663.655 us/op
+# Warmup Iteration   5: 58699.863 us/op
+Iteration   1: 58693.807 us/op
+Iteration   2: 58691.846 us/op
+Iteration   3: 58689.142 us/op
+Iteration   4: 58705.862 us/op
+Iteration   5: 58664.187 us/op
+
+# Run progress: 73.33% complete, ETA 00:13:22
+# Fork: 5 of 6
+# Warmup Iteration   1: 59670.361 us/op
+# Warmup Iteration   2: 58707.483 us/op
+# Warmup Iteration   3: 58667.622 us/op
+# Warmup Iteration   4: 58667.407 us/op
+# Warmup Iteration   5: 58701.655 us/op
+Iteration   1: 58679.878 us/op
+Iteration   2: 58674.761 us/op
+Iteration   3: 58670.693 us/op
+Iteration   4: 58719.434 us/op
+Iteration   5: 58669.068 us/op
+
+# Run progress: 76.67% complete, ETA 00:11:42
+# Fork: 6 of 6
+# Warmup Iteration   1: 59622.452 us/op
+# Warmup Iteration   2: 58694.079 us/op
+# Warmup Iteration   3: 58725.661 us/op
+# Warmup Iteration   4: 58679.204 us/op
+# Warmup Iteration   5: 58673.870 us/op
+Iteration   1: 58673.725 us/op
+Iteration   2: 58686.633 us/op
+Iteration   3: 58671.117 us/op
+Iteration   4: 58684.042 us/op
+Iteration   5: 58675.260 us/op
+
+
+Result "org.benchmark.KeyGenerationTime.sntrup857":
+  58689.467 ±(99.9%) 10.682 us/op [Average]
+  (min, avg, max) = (58664.187, 58689.467, 58730.027), stdev = 15.988
+  CI (99.9%): [58678.785, 58700.149] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 17.0.17, OpenJDK 64-Bit Server VM, 17.0.17+10-Debian-1deb12u1
+# VM invoker: /usr/lib/jvm/java-17-openjdk-amd64/bin/java
+# VM options: <none>
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 10 s each
+# Measurement: 5 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: org.benchmark.KeyGenerationTime.x25519
+
+# Run progress: 80.00% complete, ETA 00:10:01
+# Fork: 1 of 6
+# Warmup Iteration   1: 30.201 us/op
+# Warmup Iteration   2: 29.969 us/op
+# Warmup Iteration   3: 29.938 us/op
+# Warmup Iteration   4: 29.938 us/op
+# Warmup Iteration   5: 29.951 us/op
+Iteration   1: 29.973 us/op
+Iteration   2: 29.989 us/op
+Iteration   3: 30.004 us/op
+Iteration   4: 30.009 us/op
+Iteration   5: 29.982 us/op
+
+# Run progress: 83.33% complete, ETA 00:08:21
+# Fork: 2 of 6
+# Warmup Iteration   1: 29.642 us/op
+# Warmup Iteration   2: 29.497 us/op
+# Warmup Iteration   3: 29.352 us/op
+# Warmup Iteration   4: 29.401 us/op
+# Warmup Iteration   5: 29.383 us/op
+Iteration   1: 29.353 us/op
+Iteration   2: 29.356 us/op
+Iteration   3: 29.357 us/op
+Iteration   4: 29.309 us/op
+Iteration   5: 29.342 us/op
+
+# Run progress: 86.67% complete, ETA 00:06:41
+# Fork: 3 of 6
+# Warmup Iteration   1: 28.673 us/op
+# Warmup Iteration   2: 28.382 us/op
+# Warmup Iteration   3: 28.488 us/op
+# Warmup Iteration   4: 28.502 us/op
+# Warmup Iteration   5: 28.494 us/op
+Iteration   1: 28.448 us/op
+Iteration   2: 28.463 us/op
+Iteration   3: 28.437 us/op
+Iteration   4: 28.483 us/op
+Iteration   5: 28.488 us/op
+
+# Run progress: 90.00% complete, ETA 00:05:00
+# Fork: 4 of 6
+# Warmup Iteration   1: 28.788 us/op
+# Warmup Iteration   2: 28.534 us/op
+# Warmup Iteration   3: 28.480 us/op
+# Warmup Iteration   4: 28.535 us/op
+# Warmup Iteration   5: 28.452 us/op
+Iteration   1: 28.459 us/op
+Iteration   2: 28.534 us/op
+Iteration   3: 28.453 us/op
+Iteration   4: 28.484 us/op
+Iteration   5: 28.522 us/op
+
+# Run progress: 93.33% complete, ETA 00:03:20
+# Fork: 5 of 6
+# Warmup Iteration   1: 29.654 us/op
+# Warmup Iteration   2: 29.400 us/op
+# Warmup Iteration   3: 29.327 us/op
+# Warmup Iteration   4: 29.384 us/op
+# Warmup Iteration   5: 29.451 us/op
+Iteration   1: 29.446 us/op
+Iteration   2: 29.431 us/op
+Iteration   3: 29.424 us/op
+Iteration   4: 29.411 us/op
+Iteration   5: 29.396 us/op
+
+# Run progress: 96.67% complete, ETA 00:01:40
+# Fork: 6 of 6
+# Warmup Iteration   1: 29.148 us/op
+# Warmup Iteration   2: 28.972 us/op
+# Warmup Iteration   3: 28.920 us/op
+# Warmup Iteration   4: 28.915 us/op
+# Warmup Iteration   5: 28.927 us/op
+Iteration   1: 28.917 us/op
+Iteration   2: 28.895 us/op
+Iteration   3: 28.900 us/op
+Iteration   4: 28.947 us/op
+Iteration   5: 28.888 us/op
+
+
+Result "org.benchmark.KeyGenerationTime.x25519":
+  29.103 ±(99.9%) 0.369 us/op [Average]
+  (min, avg, max) = (28.437, 29.103, 30.009), stdev = 0.553
+  CI (99.9%): [28.734, 29.473] (assumes normal distribution)
+
+
+# Run complete. Total time: 00:50:08
+
+REMEMBER: The numbers below are just data. To gain reusable insights, you need to follow up on
+why the numbers are the way they are. Use profilers (see -prof, -lprof), design factorial
+experiments, perform baseline and negative tests that provide experimental control, make sure
+the benchmarking environment is safe on JVM/OS/HW level, ask for reviews from the domain experts.
+Do not assume the numbers tell you what you want them to tell.
+
+NOTE: Current JVM experimentally supports Compiler Blackholes, and they are in use. Please exercise
+extra caution when trusting the results, look into the generated code to check the benchmark still
+works, and factor in a small probability of new VM bugs. Additionally, while comparisons between
+different JVMs are already problematic, the performance difference caused by different Blackhole
+modes can be very significant. Please make sure you use the consistent Blackhole mode for comparisons.
+
+Benchmark                    Mode  Cnt      Score    Error  Units
+KeyGenerationTime.mlkem1024  avgt   30     87.249 ±  2.517  us/op
+KeyGenerationTime.mlkem768   avgt   30     57.383 ±  2.395  us/op
+KeyGenerationTime.sntrup761  avgt   30  46343.508 ± 12.070  us/op
+KeyGenerationTime.sntrup857  avgt   30  58689.467 ± 10.682  us/op
+KeyGenerationTime.x25519     avgt   30     29.103 ±  0.369  us/op
+

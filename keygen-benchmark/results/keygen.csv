@@ -1,0 +1,6 @@
+"Benchmark","Mode","Threads","Samples","Score","Score Error (99.9%)","Unit"
+"org.benchmark.KeyGenerationTime.mlkem1024","avgt",1,30,87.248916,2.516589,"us/op"
+"org.benchmark.KeyGenerationTime.mlkem768","avgt",1,30,57.382639,2.394838,"us/op"
+"org.benchmark.KeyGenerationTime.sntrup761","avgt",1,30,46343.507864,12.069983,"us/op"
+"org.benchmark.KeyGenerationTime.sntrup857","avgt",1,30,58689.466898,10.681914,"us/op"
+"org.benchmark.KeyGenerationTime.x25519","avgt",1,30,29.103333,0.369277,"us/op"

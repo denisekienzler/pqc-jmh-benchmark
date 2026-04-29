@@ -1,0 +1,5 @@
+"Benchmark","Mode","Threads","Samples","Score","Score Error (99.9%)","Unit"
+"org.benchmark.DecapsulationTime.mlkem1024","avgt",1,30,108.273875,0.325662,"us/op"
+"org.benchmark.DecapsulationTime.mlkem768","avgt",1,30,74.457431,0.236244,"us/op"
+"org.benchmark.DecapsulationTime.sntrup761","avgt",1,30,17746.974085,3.003831,"us/op"
+"org.benchmark.DecapsulationTime.sntrup857","avgt",1,30,22489.840539,2.936595,"us/op"

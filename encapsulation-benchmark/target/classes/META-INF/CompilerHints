@@ -1,0 +1,16 @@
+dontinline,*.*_all_jmhStub
+dontinline,*.*_avgt_jmhStub
+dontinline,*.*_sample_jmhStub
+dontinline,*.*_ss_jmhStub
+dontinline,*.*_thrpt_jmhStub
+inline,org/benchmark/EncapsulationTime.mlkem1024
+inline,org/benchmark/EncapsulationTime.mlkem1024setup
+inline,org/benchmark/EncapsulationTime.mlkem768
+inline,org/benchmark/EncapsulationTime.mlkem768setup
+inline,org/benchmark/EncapsulationTime.setupRandom
+inline,org/benchmark/EncapsulationTime.sntrup761
+inline,org/benchmark/EncapsulationTime.sntrup761setup
+inline,org/benchmark/EncapsulationTime.sntrup857
+inline,org/benchmark/EncapsulationTime.sntrup857setup
+inline,org/benchmark/EncapsulationTime.x25519agreement
+inline,org/benchmark/EncapsulationTime.x25519setup

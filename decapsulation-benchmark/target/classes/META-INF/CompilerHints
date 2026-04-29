@@ -1,0 +1,13 @@
+dontinline,*.*_all_jmhStub
+dontinline,*.*_avgt_jmhStub
+dontinline,*.*_sample_jmhStub
+dontinline,*.*_ss_jmhStub
+dontinline,*.*_thrpt_jmhStub
+inline,org/benchmark/DecapsulationTime.mlkem1024
+inline,org/benchmark/DecapsulationTime.mlkem1024setup
+inline,org/benchmark/DecapsulationTime.mlkem768
+inline,org/benchmark/DecapsulationTime.mlkem768setup
+inline,org/benchmark/DecapsulationTime.sntrup761
+inline,org/benchmark/DecapsulationTime.sntrup761setup
+inline,org/benchmark/DecapsulationTime.sntrup857
+inline,org/benchmark/DecapsulationTime.sntrup857setup
