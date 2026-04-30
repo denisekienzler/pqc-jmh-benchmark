@@ -1,4 +1,4 @@
-# JMH Benchmarking project for key establishment algorithm parameter sets x25519, mlkem768, mlkem1024, sntrup761, and sntrup857.
+# JMH Benchmarking project for key establishment algorithms ECDH, ML-KEM, and SNTRUP.
 
 *Developed as part of my Bachelor's thesis "Hybrid ratchet algorithms for quantum-resistant encrypted messaging: Comparing the different approaches by Signal and SimpleX" by Denise Kienzler*
 
@@ -9,21 +9,31 @@ This benchmarking program uses Java Microbenchmark Harness to measure the averag
 ## Usage
 
 Download, unzip, & change directory:
+
 `curl -L -o pqc-bench.zip https://github.com/denisekienzler/pqc-jmh-benchmark/archive/refs/heads/main.zip`
+
 `unzip pqc-bench.zip`
+
 `cd pqc-jmh-benchmark-main/`
 
 Run:
+
 `java -jar keygen-benchmark/target/benchmarks.jar`
+
 `java -jar encapsulation-benchmark/target/benchmarks.jar`
+
 `java -jar decapsulation-benchmark/target/benchmarks.jar`
 
 For help:
+
 `java -jar keygen-benchmark/target/benchmarks.jar --help`
 
 My results (hardware specs in next chapter):
+
 `less keygen-benchmark/results/keygen.txt`
+
 `less encapsulation-benchmark/results/encap.txt`
+
 `less decapsulation-benchmark/results/decap.txt`
 
 ## Excerpt from Bachelor's thesis
